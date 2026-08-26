@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>PanoramaViewer.js — Demo</title>
+<link rel="stylesheet" href="panorama-viewer.css">
+</head>
+<body style="margin:0;padding:40px;font-family:sans-serif;background:#111;color:#eee;">
+<h1>PanoramaViewer.js demo</h1>
+
+<h2>Example 1 — default size, auto-initialized</h2>
+<div class="pano-viewer">
+  <img class="pano-source" src="your-panorama-1.jpg" alt="360 panorama" style="display:none;">
+</div>
+
+<h2>Example 2 — custom size via inline style</h2>
+<div class="pano-viewer" style="width:800px;height:300px;">
+  <img class="pano-source" src="your-panorama-2.jpg" alt="360 panorama" style="display:none;">
+</div>
+
+<!-- Note: <canvas> and the "drag to look around" hint are created
+     automatically by the library — you only need the outer div + img. -->
+
+<script src="panorama-viewer.js"></script>
+
+</body>
+</html>
